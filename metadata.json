@@ -1,0 +1,6 @@
+{
+  "name": "Hostal Agenda",
+  "description": "Aplicación móvil para agendar huéspedes, gestionar habitaciones, compras a crédito y registrar pagos en un hostal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
